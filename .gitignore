@@ -1,0 +1,65 @@
+# See https://help.github.com/articles/ignoring-files for more about ignoring files.
+## Ignore bundler config
+/.bundle
+
+# Ignore all environment files (except templates)
+.env*
+!/.env*.erb
+
+# Ignore log files and temp files
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+
+# Ignore PID files but keep directories
+/tmp/pids/*
+!/tmp/pids/
+!/tmp/pids/.keep
+
+# Ignore uploaded files (Active Storage) and local DB files
+/storage/*
+!/storage/.keep
+/tmp/storage/*
+!/tmp/storage/
+!/tmp/storage/.keep
+
+# Ignore compiled assets
+/public/assets
+/node_modules
+/yarn-error.log
+/build
+
+# Ignore master key for credentials
+/config/master.key
+
+# Ignore Byebug command history
+.byebug_history
+
+# Ignore database files (SQLite, if any)
+*.sqlite3
+*.sqlite3-journal
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE/editor files
+/.idea
+.vscode/
+*.swp
+*.swo
+*.swn
+*.sublime-project
+*.sublime-workspace
+
+# Ignore coverage reports
+/coverage/
+/spec/tmp
+
+# Ignore log files for test and development
+*.log
+
+# Ignore Rails secret storage
+/config/credentials.yml.enc
+
