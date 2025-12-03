@@ -1,6 +1,6 @@
 source "https://rubygems.org"
 
-ruby "3.0.2"
+ruby "3.2.2"
 
 gem "rails", "~> 7.1.6"
 
@@ -54,3 +54,6 @@ group :development do
   # gem "spring"
 end
 
+
+
+gem "tailwindcss-rails", "~> 4.4"
